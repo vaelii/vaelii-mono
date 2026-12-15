@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="badge_diamond_open" format="2">
+	<unicode hex="E105"/>
+	<advance width="1200"/>
+	<outline>
+		<contour>
+			<point x="600" y="578" type="line"/>
+			<point x="300" y="278" type="line"/>
+			<point x="600" y="-22" type="line"/>
+			<point x="900" y="278" type="line"/>
+		</contour>
+		<contour>
+			<point x="600" y="478" type="line"/>
+			<point x="800" y="278" type="line"/>
+			<point x="600" y="78" type="line"/>
+			<point x="400" y="278" type="line"/>
+		</contour>
+	</outline>
+</glyph>

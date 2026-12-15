@@ -1,0 +1,84 @@
+{
+  "family": "Vaelii Mono",
+  "ligatures": [
+    {
+      "text": ";;=>",
+      "input": ["semicolon", "semicolon", "equal", "greater"],
+      "components": [["semicolon", 0], ["semicolon", 600], ["equal_greater", 1702, -80]],
+      "ligature": "semicolon_semicolon_equal_greater",
+      "cells": 4,
+      "kind": "wide"
+    },
+    {
+      "text": ";=>",
+      "input": ["semicolon", "equal", "greater"],
+      "components": [["semicolon", 0], ["equal_greater", 1102, -80]],
+      "ligature": "semicolon_equal_greater",
+      "cells": 3,
+      "kind": "wide"
+    },
+    {
+      "text": "...",
+      "input": ["period", "period", "period"],
+      "ligature": "period_period_period",
+      "cells": 3,
+      "kind": "compressed"
+    },
+    {
+      "text": "->>",
+      "input": ["hyphen", "greater", "greater"],
+      "ligature": "hyphen_greater_greater",
+      "cells": 3,
+      "kind": "compressed"
+    },
+    {
+      "text": "->",
+      "input": ["hyphen", "greater"],
+      "ligature": "hyphen_greater",
+      "cells": 2,
+      "kind": "compressed"
+    },
+    {
+      "text": "==",
+      "input": ["equal", "equal"],
+      "ligature": "equal_equal",
+      "cells": 2,
+      "kind": "compressed"
+    },
+    {
+      "text": "..",
+      "input": ["period", "period"],
+      "ligature": "period_period",
+      "cells": 2,
+      "kind": "compressed"
+    },
+    {
+      "text": "=>",
+      "input": ["equal", "greater"],
+      "ligature": "equal_greater",
+      "cells": 2,
+      "kind": "compressed"
+    },
+    {
+      "text": "&&",
+      "input": ["ampersand", "ampersand"],
+      "ligature": "ampersand_ampersand",
+      "cells": 2,
+      "kind": "compressed"
+    },
+    {
+      "text": "||",
+      "input": ["bar", "bar"],
+      "ligature": "bar_bar",
+      "cells": 2,
+      "kind": "compressed"
+    },
+    {
+      "text": "++",
+      "input": ["plus", "plus"],
+      "ligature": "plus_plus",
+      "cells": 2,
+      "kind": "compressed"
+    }
+  ]
+}

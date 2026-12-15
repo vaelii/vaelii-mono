@@ -1,0 +1,7 @@
+# Direct dependencies. requirements.lock lists every transitive version;
+# regenerate it with `.venv/bin/pip freeze | sort > requirements.lock` after
+# editing this file.
+afdko==4.0.3
+fontmake==3.11.1
+fonttools[woff]==4.60.2
+brotli==1.2.1

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="semicolon_semicolon_equal_greater" format="2">
+  <advance width="2400"/>
+  <outline>
+    <component base="semicolon" xOffset="0" yOffset="0"/>
+    <component base="semicolon" xOffset="600" yOffset="0"/>
+    <component base="equal_greater" xOffset="1702" yOffset="-80"/>
+  </outline>
+</glyph>

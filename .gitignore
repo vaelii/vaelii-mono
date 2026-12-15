@@ -1,0 +1,22 @@
+# build output
+build/
+
+# stray font binaries at the repo root
+VaeliiMono*.otf
+VaeliiMono*.ttf
+
+# generated instance binaries
+font.ttf
+
+# local Python toolchain
+.venv/
+
+# generated instance UFOs (scripts/makeInstances.sh)
+sources/Roman/Instances/*/font.ufo/
+sources/Italic/Instances/*/font.ufo/
+
+# linked from ~/null/settings/home/null/vaelii-mono/CLAUDE.md
+/CLAUDE.md
+
+# Python bytecode from the tests importing scripts/
+__pycache__/

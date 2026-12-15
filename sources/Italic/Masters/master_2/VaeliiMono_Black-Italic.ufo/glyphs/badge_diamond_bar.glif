@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="badge_diamond_bar" format="2">
+	<unicode hex="E108"/>
+	<advance width="1200"/>
+	<outline>
+		<contour>
+			<point x="600" y="578" type="line"/>
+			<point x="300" y="278" type="line"/>
+			<point x="600" y="-22" type="line"/>
+			<point x="900" y="278" type="line"/>
+		</contour>
+		<contour>
+			<point x="360" y="315" type="line"/>
+			<point x="840" y="315" type="line"/>
+			<point x="840" y="241" type="line"/>
+			<point x="360" y="241" type="line"/>
+		</contour>
+	</outline>
+</glyph>

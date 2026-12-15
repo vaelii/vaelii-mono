@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="badge_square_split_open_left" format="2">
+	<advance width="1200"/>
+	<outline>
+		<contour>
+			<point x="600" y="-22" type="line"/>
+			<point x="600" y="578" type="line"/>
+			<point x="348" y="578" type="line"/>
+			<point x="321.49" y="578"/>
+			<point x="300" y="556.51"/>
+			<point x="300" y="530" type="curve"/>
+			<point x="300" y="26" type="line"/>
+			<point x="300" y="-0.51"/>
+			<point x="321.49" y="-22"/>
+			<point x="348" y="-22" type="curve"/>
+		</contour>
+		<contour>
+			<point x="600" y="78" type="line"/>
+			<point x="448" y="78" type="line"/>
+			<point x="421.49" y="78"/>
+			<point x="400" y="99.49"/>
+			<point x="400" y="126" type="curve"/>
+			<point x="400" y="430" type="line"/>
+			<point x="400" y="456.51"/>
+			<point x="421.49" y="478"/>
+			<point x="448" y="478" type="curve"/>
+			<point x="600" y="478" type="line"/>
+		</contour>
+	</outline>
+</glyph>

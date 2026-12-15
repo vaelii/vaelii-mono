@@ -1,0 +1,75 @@
+feature calt {
+  lookup semicolon_semicolon_equal_greater {
+    sub semicolon semicolon equal greater by semicolon_semicolon_equal_greater;
+  } semicolon_semicolon_equal_greater;
+
+  lookup semicolon_equal_greater {
+    sub semicolon equal greater by semicolon_equal_greater;
+  } semicolon_equal_greater;
+
+  lookup period_period_period {
+    ignore sub period period' period period;
+    ignore sub period' period period period;
+    sub LIG LIG period' by period_period_period;
+    sub LIG  period' period  by LIG;
+    sub period'   period  period  by LIG;
+  } period_period_period;
+
+  lookup hyphen_greater_greater {
+    ignore sub hyphen hyphen' greater greater;
+    ignore sub hyphen' greater greater greater;
+    sub LIG LIG greater' by hyphen_greater_greater;
+    sub LIG  greater' greater  by LIG;
+    sub hyphen'   greater  greater  by LIG;
+  } hyphen_greater_greater;
+
+  lookup hyphen_greater {
+    ignore sub hyphen hyphen' greater;
+    ignore sub hyphen' greater greater;
+    sub LIG greater' by hyphen_greater;
+    sub hyphen'  greater  by LIG;
+  } hyphen_greater;
+
+  lookup equal_equal {
+    ignore sub equal equal' equal;
+    ignore sub equal' equal equal;
+    sub LIG equal' by equal_equal;
+    sub equal'  equal  by LIG;
+  } equal_equal;
+
+  lookup period_period {
+    ignore sub period period' period;
+    ignore sub period' period period;
+    sub LIG period' by period_period;
+    sub period'  period  by LIG;
+  } period_period;
+
+  lookup equal_greater {
+    ignore sub equal equal' greater;
+    ignore sub equal' greater greater;
+    sub LIG greater' by equal_greater;
+    sub equal'  greater  by LIG;
+  } equal_greater;
+
+  lookup ampersand_ampersand {
+    ignore sub ampersand ampersand' ampersand;
+    ignore sub ampersand' ampersand ampersand;
+    sub LIG ampersand' by ampersand_ampersand;
+    sub ampersand'  ampersand  by LIG;
+  } ampersand_ampersand;
+
+  lookup bar_bar {
+    ignore sub bar bar' bar;
+    ignore sub bar' bar bar;
+    sub LIG bar' by bar_bar;
+    sub bar'  bar  by LIG;
+  } bar_bar;
+
+  lookup plus_plus {
+    ignore sub plus plus' plus;
+    ignore sub plus' plus plus;
+    sub LIG plus' by plus_plus;
+    sub plus'  plus  by LIG;
+  } plus_plus;
+
+} calt;

@@ -1,0 +1,15 @@
+include (../../../../features/familyTables.fea);
+
+table OS/2 {
+	include (../os2.fea);
+	include (../../../familyUnicodeRange.fea);
+	include (../../../../features/familyOS2.fea);
+} OS/2;
+
+table name {
+	include (../../../../features/familynameIDs.fea);
+} name;
+
+include (../../../familyGSUB.fea);
+include (../../../../features/familyGPOS.fea);
+include (../../../../features/ligatures.fea);

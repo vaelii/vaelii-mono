@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="badge_square_split_open" format="2">
+	<unicode hex="E10D"/>
+	<advance width="1200"/>
+	<outline>
+		<component base="badge_square_split_open_left"/>
+		<component base="badge_square_split_open_right"/>
+	</outline>
+</glyph>

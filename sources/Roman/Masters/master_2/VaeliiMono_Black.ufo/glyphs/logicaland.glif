@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="logicaland" format="2">
+	<unicode hex="2227"/>
+	<advance width="600"/>
+	<outline>
+		<contour>
+			<point x="30" y="25" type="line"/>
+			<point x="300" y="635" type="line"/>
+			<point x="570" y="25" type="line"/>
+			<point x="417.227" y="25" type="line"/>
+			<point x="300" y="289.846" type="line"/>
+			<point x="182.773" y="25" type="line"/>
+		</contour>
+	</outline>
+</glyph>

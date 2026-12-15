@@ -1,0 +1,196 @@
+FONTLOG for Vaelii Mono
+
+This file provides detailed information on the Vaelii Mono font software.
+Distribute it with the Vaelii Mono fonts and any derivative works.
+
+Basic Font Information
+
+Vaelii Mono is a Unicode typeface family that supports languages that use
+the Latin script, and Greek and Cyrillic in the Roman styles. It is a
+modified version of Hasklig by Ian Tuomi and Teo Tuominen, which extends
+Source Code Pro by Paul D. Hunt (Adobe). The family has 14 styles from
+ExtraLight to Black, with italics, 11 calt ligatures, seven ss sets, 15 cv
+sets and 16 badge glyphs at U+E100-E10F. The font software is under the SIL
+Open Font License 1.1, with Reserved Font Names 'Source' (Adobe) and
+'Vaelii' (Vaelii LLC).
+
+The sources derive from Hasklig at commit 5344dc8 (2021-02-12). Hasklig's
+last Source Code Pro sync is commit c3bf2c75 (2020-11-17), which carries
+Source Code Pro Roman 2.032, Italic 1.052 and VAR 1.012. Source Code Pro
+2.038 (2021-01-15) postdates that sync. The family imports its diacritics
+GSUB fix: candrabinducmb in the Italic mark class, brevecmb.cyrcap in the
+Italic case class and istroke.a in the Roman ccmp list. Its other changes
+are not needed here. The style-linking fix applies to SCP's variable-font
+metadata. Our variable fonts set their own names and STAT. The Italic
+space is already 600 units. Source Code Pro 2.040 (2023-04-04) and 2.042
+(2023-04-12) normalize the SCP sources, rename the masters and recompile
+the statics against the variable font. Those are SCP build changes and are
+not part of this family.
+
+Neither upstream project shipped a FONTLOG. The Source Code Pro and Hasklig
+entries below reconstruct their release history from Source Code Pro's
+release notes (carried in Hasklig's relnotes.txt) and Hasklig's
+CHANGELOG.md.
+
+ChangeLog
+
+2026-12-14 (Vaelii Mono 1.000)
+- Import Hasklig at commit 5344dc8.
+- Rename the family to Vaelii Mono.
+- Add the Vaelii LLC modification copyright and Reserved Font Name 'Vaelii'.
+  The LICENSE opens with the Hasklig and Source Code Pro lineage, then the
+  Vaelii and Adobe notices. It carries no Atkinson notice.
+- Draw the hooked q and the twelve Vaelii math symbols. The q hook is
+  inspired by Atkinson Hyperlegible. The math symbols follow Fira Math.
+- Add the 16 badge glyphs at U+E100-E10F with COLR v0/CPAL split colours,
+  the 11 calt ligatures, the seven ss sets and the 15 cv sets.
+- Remove the 46 unreachable Hasklig ligature glyphs and the two
+  mathnotslash helpers. The Roman faces carry 1611 glyphs and the Italic
+  1314.
+- Import Source Code Pro 2.038's diacritics GSUB fix. The Italic mark
+  class gains candrabinducmb and its case class gains brevecmb.cyrcap. The
+  base class already carried brevecmb.cyr, so the case class was one glyph
+  short and the pair substitution mapped the marks one place off. The
+  Roman ccmp list gains istroke.a.
+- Set the release names and tables: weight-only STAT names, head and hhea
+  bounds for 200/400/900, CFF weight, version, encoding and width, TTF
+  version and maxp, and GDEF class 1 from the mark feature's base set plus
+  classes 2 and 4.
+- Copy each static's GPOS and GDEF from the variable font at that static's
+  weight, because the per-weight mark sidecars are stale at some weights.
+- Build 14 statics, two variable fonts and woff2 for all 14 styles.
+- Set SOURCE_DATE_EPOCH and list every Python package version in
+  requirements.lock, so repeated builds match.
+- Add eight tests and run them in CI after make test builds the webfonts.
+
+2020-12-22 (Hasklig 1.2)
+- Include the latest Source Code Pro master
+  (adobe-fonts/source-code-pro@14875b7).
+- Resolve the Big Sur issue (#123).
+
+2020-10-09 (Source Code Pro 2.032 / Italic 1.052)
+- Remove the SVG table, so text editing apps can colour the text.
+
+2017-01-22 (Hasklig 1.1)
+- Add the ligatures ->>, :::, >=>, <=<, <=> and <->.
+- Switch to the Fira Code calt code, which does not ligate long runs of
+  one character.
+- Fix the ++ and +++ line inconsistency in the heavy italic weights.
+
+2017-01-21 (Hasklig 1.0)
+- Update to the latest Source Code Pro.
+- Move to the ligature substitution mechanism from Fira Code.
+
+2016-06-09 (Source Code Pro 2.030 / Italic 1.050)
+- Update the Q outlines for interpolation.
+
+2016-06-08 (Source Code Pro 2.028 / Italic 1.048)
+- Update the Q outlines for CFF hinting.
+- Correct the feature rules for capital figures and the alternate 1s.
+- Name the fi and fl ligatures f_i and f_l.
+
+2016-06-01 (Source Code Pro 2.026 / Italic 1.046)
+- Redesign the 1s for character recognition and add alternates for l and 1.
+- Remove the coloured artwork from the default glyph forms.
+- Add IVSes for the emoji representation of the pictorial glyphs.
+
+2016-05-05 (Source Code Pro 2.020 / Italic 1.040)
+- Fix the italic issue #121.
+- Add TrueType hints to the box drawing characters, with manual hints for
+  horizontal connection.
+
+2016-05-02 (Source Code Pro 2.015 / Italic 1.035)
+- Redesign the box drawing shades and add TrueType hints to the box
+  drawing characters.
+- Zero the fraction widths in the frac feature.
+- Remove the NULL and CR glyphs from the TrueType fonts and gzip the SVG
+  table documents.
+
+2016-01-27 (Hasklig 1.0 beta)
+- Improve application support.
+
+2015-12-31 (Hasklig 0.9)
+- Convert to UFO and update the base fonts to Source Code Pro 2.010:
+  italics, Greek and Cyrillic, and the powerline symbols.
+- Add the tags that enable support in some IntelliJ IDEA builds.
+
+2015-07-07 (Source Code Pro 2.010 / Italic 1.030)
+- Fix the hinting of Regular OE and tugrik and the invsmileface path.
+- Nudge the dot accent and adjust the cedilla design and position.
+
+2015-06-25 (Source Code Pro 2.005 / Italic 1.025)
+- Add the missing Arabic and Hebrew transliteration characters.
+- Add coffee, heartblackheavy and robotface.
+- Update the ring-half and smiley glyphs and reorder some glyphs.
+- Fix the CVT errors in the italics and add UI names to the cv features.
+- Add SVG coloured versions of the checkbox, music, heart, diamond,
+  smiley, coffee, poo, robot and lock glyphs.
+
+2015-06-09 (Source Code Pro 2.001)
+- Update the intermediate-weight glyphs from the intermediate master.
+- Add the ss04 alternate i, extended Latin (IPA), Greek and Cyrillic in
+  the uprights, the cv character variants and WGL4 coverage.
+- Add the smiling poo emoji.
+- Change the vendor ID from ADBE to ADBO and remove the full license text
+  from the name table.
+- Add the powerline symbols, the requested math operators and geometric
+  shapes, and lengthen the em dash.
+
+2015-06-09 (Source Code Pro 1.020, italics)
+- First release of the italics.
+
+2014-07-28 (Hasklig 0.4)
+- Add the ligatures <*, <*>, <+>, <$>, ***, <|>, !!, ||, === and ==>.
+- Add the powerline symbol support.
+
+2014-04-26 (Hasklig 0.3)
+- Add the ligatures <<<, >>>, <> and +++.
+
+2014-04-20 (Hasklig 0.2)
+- Lengthen == and /= to match the other equals signs.
+
+2014-04-19 (Hasklig 0.1)
+- First release, with the ligatures <-, ->, =>, >>, <<, >>=, =<<, .., ...,
+  ::, -<, >-, -<<, >>-, ++, /= and ==.
+
+2013-01-11 (Source Code Pro 1.017)
+- Hint the default asterisk in the styles missed in 1.016.
+- Update the asterisk, bar and broken bar designs.
+
+2013-01-09 (Source Code Pro 1.016)
+- Hint the default asterisk in all styles and add a Medium weight.
+- Centre the box drawing dashes in their glyph height and width.
+
+2012-11-29 (Source Code Pro 1.013)
+- Update the asterisk and hyphen for coding and realign the math and
+  punctuation glyphs.
+- Add the ss01 typographic alternates and the ss04 alternate dollar sign.
+- Add IPA characters, box drawing characters and block elements.
+
+2012-10-19 (Source Code Pro 1.011)
+- Rebuild the fonts with a new MakeOTF version.
+
+2012-09-30 (Source Code Pro 1.010)
+- Fix the TrueType hinting of the Bold ampersand.
+
+2012-09-20 (Source Code Pro 1.009)
+- First release.
+
+Acknowledgements
+
+- Source Code Pro: Paul D. Hunt, Adobe.
+- Hasklig: Ian Tuomi, Teo Tuominen.
+- Fira Math: Xiangdong Zeng. The math symbol proportions, the not-sign
+  angles and the subset curves follow it.
+- Atkinson Hyperlegible: Braille Institute of America. The q hook is
+  inspired by it.
+- Vaelii Mono: Vaelii LLC.
+
+Copyright
+
+Copyright 2026 Vaelii LLC (https://vaelii.com), with Reserved Font Name
+'Vaelii'. All Rights Reserved.
+
+Copyright 2010-2019 Adobe (http://www.adobe.com/), with Reserved Font Name
+'Source'. All Rights Reserved. Source is a trademark of Adobe in the United
+States and/or other countries.

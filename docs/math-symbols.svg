@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="1174" viewBox="0 0 670 1174" font-family="'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect x="1" y="1" width="668" height="1172" rx="18" fill="#0c0d11" stroke="#262a3b" stroke-width="2"/>
+<text x="24" y="52" fill="#e7e9f0" font-size="20" font-weight="600" letter-spacing="2.5">MATH SYMBOLS</text>
+<text x="24" y="76" fill="#6f7689" font-size="11" letter-spacing="1.8">VAELII MONO VS STOCK HASKLIG (SOURCE CODE PRO) · ALIGNED ON THE MATH AXIS</text>
+<rect x="270" y="96" width="200" height="1038" fill="#161824" opacity="0.55"/>
+<text x="370" y="122" fill="#a78bfa" font-size="9" letter-spacing="1" text-anchor="middle">VAELII MONO</text>
+<text x="570" y="122" fill="#9aa1b4" font-size="9" letter-spacing="1" text-anchor="middle">STOCK HASKLIG</text>
+<line x1="270" y1="191" x2="646" y2="191" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="195" fill="#e7e9f0" font-size="11">¬&#160;&#160;NOT SIGN</text>
+<text x="24" y="209" fill="#6f7689" font-size="9">U+00AC</text>
+<g fill="#e7e9f0"><path d="M20 408H508V180H580V480H20Z" transform="translate(370,191) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><path d="M449 104H515V361H85V299H449Z" transform="translate(570,191) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<line x1="270" y1="273" x2="646" y2="273" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="277" fill="#e7e9f0" font-size="11">∃&#160;&#160;THERE EXISTS</text>
+<text x="24" y="291" fill="#6f7689" font-size="9">U+2203</text>
+<g fill="#e7e9f0"><path d="M70 0H486V656H80V586H402V380H130V309H402V71H70Z" transform="translate(370,273) scale(0.08,-0.08) translate(-278,-330)"/></g>
+<g fill="#e7e9f0"><path d="M70 0H486V656H80V586H402V380H130V309H402V71H70Z" transform="translate(570,273) scale(0.08,-0.08) translate(-278,-330)"/></g>
+<line x1="270" y1="355" x2="646" y2="355" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="359" fill="#e7e9f0" font-size="11">∧&#160;&#160;LOGICAL AND</text>
+<text x="24" y="373" fill="#6f7689" font-size="9">U+2227</text>
+<g fill="#e7e9f0"><path d="M39 47H118L300 438L482 47H561L300 613Z" transform="translate(370,355) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><text x="570" y="359" fill="#6f7689" font-size="14" text-anchor="middle">-</text></g>
+<line x1="270" y1="437" x2="646" y2="437" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="441" fill="#e7e9f0" font-size="11">∘&#160;&#160;RING OPERATOR</text>
+<text x="24" y="455" fill="#6f7689" font-size="9">U+2218</text>
+<g fill="#e7e9f0"><path d="M300 188C378 188 442 252 442 330C442 408 378 472 300 472C222 472 158 408 158 330C158 252 222 188 300 188ZM300 260C261 260 230 291 230 330C230 369 261 400 300 400C339 400 370 369 370 330C370 291 339 260 300 260Z" transform="translate(370,437) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><text x="570" y="441" fill="#6f7689" font-size="14" text-anchor="middle">-</text></g>
+<line x1="270" y1="519" x2="646" y2="519" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="523" fill="#e7e9f0" font-size="11">⇒&#160;&#160;RIGHTWARDS DOUBLE ARROW</text>
+<text x="24" y="537" fill="#6f7689" font-size="9">U+21D2</text>
+<g fill="#e7e9f0"><path d="M-12 212H383L257 109L304 63L612 328V332L304 597L257 551L383 448H-12V394H449L525 332V328L449 266H-12Z" transform="translate(370,519) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><path d="M309 -15 582 250V254L309 519L267 473L378 370H29V316H437L504 254V250L437 188H29V134H378L267 31Z" transform="translate(570,519) scale(0.08,-0.08) translate(-305.5,-330)"/></g>
+<line x1="270" y1="601" x2="646" y2="601" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="605" fill="#e7e9f0" font-size="11">−&#160;&#160;MINUS SIGN</text>
+<text x="24" y="619" fill="#6f7689" font-size="9">U+2212</text>
+<g fill="#e7e9f0"><path d="M85 299H515V361H85Z" transform="translate(370,601) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><path d="M85 299H515V361H85Z" transform="translate(570,601) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<line x1="270" y1="683" x2="646" y2="683" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="687" fill="#e7e9f0" font-size="11">⊆&#160;&#160;SUBSET OF OR EQUAL TO</text>
+<text x="24" y="701" fill="#6f7689" font-size="9">U+2286</text>
+<g fill="#e7e9f0"><path d="M566 122V194H280C234 194 189 217 157 258C124 299 106 354 106 412C106 470 124 525 157 566C189 607 234 630 280 630H566V702H280C215 702 152 671 106 617C60 563 34 489 34 412C34 335 60 261 106 207C152 153 215 122 280 122ZM44 -42H566V30H44Z" transform="translate(370,683) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><text x="570" y="687" fill="#6f7689" font-size="14" text-anchor="middle">-</text></g>
+<line x1="270" y1="765" x2="646" y2="765" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="769" fill="#e7e9f0" font-size="11">∈&#160;&#160;ELEMENT OF</text>
+<text x="24" y="783" fill="#6f7689" font-size="9">U+2208</text>
+<g fill="#e7e9f0"><path d="M566 40V112H280C234 112 189 135 157 176C131 208 114 249 108 294H566V366H108L109 368C115 412 131 452 157 484C189 525 234 548 280 548H566V620H280C215 620 152 589 106 535C60 481 34 407 34 330C34 253 60 179 106 125C152 71 215 40 280 40Z" transform="translate(370,765) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><text x="570" y="769" fill="#6f7689" font-size="14" text-anchor="middle">-</text></g>
+<line x1="270" y1="847" x2="646" y2="847" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="851" fill="#e7e9f0" font-size="11">∀&#160;&#160;FOR ALL</text>
+<text x="24" y="865" fill="#6f7689" font-size="9">U+2200</text>
+<g fill="#e7e9f0"><path d="M568 656H483L420 456H182L120 656H32L253 0H347ZM299 68C279 144 257 216 234 289L203 389H399L368 289C345 216 324 144 303 68Z" transform="translate(370,847) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><path d="M568 656H483L420 456H182L120 656H32L253 0H347ZM299 68C279 144 257 216 234 289L203 389H399L368 289C345 216 324 144 303 68Z" transform="translate(570,847) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<line x1="270" y1="929" x2="646" y2="929" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="933" fill="#e7e9f0" font-size="11">∅&#160;&#160;EMPTY SET</text>
+<text x="24" y="947" fill="#6f7689" font-size="9">U+2205</text>
+<g fill="#e7e9f0"><path d="M-8 -10H108L138 31C186 5 241 -10 300 -10C488 -10 640 142 640 330C640 426 601 512 537 574L608 670H492L462 629C414 655 359 670 300 670C112 670 -40 518 -40 330C-40 234 -1 148 63 86ZM32 330C32 478 152 598 300 598C343 598 383 588 419 570L106 145C60 193 32 258 32 330ZM300 62C257 62 217 72 181 90L494 515C540 467 568 402 568 330C568 182 448 62 300 62Z" transform="translate(370,929) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><text x="570" y="933" fill="#6f7689" font-size="14" text-anchor="middle">-</text></g>
+<line x1="270" y1="1011" x2="646" y2="1011" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="1015" fill="#e7e9f0" font-size="11">≠&#160;&#160;NOT EQUAL TO</text>
+<text x="24" y="1029" fill="#6f7689" font-size="9">U+2260</text>
+<g fill="#e7e9f0"><path d="M188 64 262 192H515V254H298L385 406H515V468H421L474 560L412 596L338 468H85V406H302L215 254H85V192H179L126 100Z" transform="translate(370,1011) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><path d="M112 65H173L249 192H515V254H285L376 406H515V468H412L488 595H427L351 468H85V406H315L224 254H85V192H188Z" transform="translate(570,1011) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<line x1="270" y1="1093" x2="646" y2="1093" stroke="#2d3246" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="1097" fill="#e7e9f0" font-size="11">⊂&#160;&#160;SUBSET OF</text>
+<text x="24" y="1111" fill="#6f7689" font-size="9">U+2282</text>
+<g fill="#e7e9f0"><path d="M566 40V112H280C234 112 189 135 157 176C124 217 106 272 106 330C106 388 124 443 157 484C189 525 234 548 280 548H566V620H280C215 620 152 589 106 535C60 481 34 407 34 330C34 253 60 179 106 125C152 71 215 40 280 40Z" transform="translate(370,1093) scale(0.08,-0.08) translate(-300,-330)"/></g>
+<g fill="#e7e9f0"><text x="570" y="1097" fill="#6f7689" font-size="14" text-anchor="middle">-</text></g>
+</svg>

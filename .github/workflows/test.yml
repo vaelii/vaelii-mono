@@ -1,0 +1,38 @@
+name: test
+
+# The font build, once per push: the generated families, the two variable fonts,
+# the woff2 for all fourteen styles, and the eight tests that read the build.
+# requirements.lock lists the Python versions; HarfBuzz and ttfautohint come
+# from the 24.04 image.
+#
+# Every `uses:` below is a commit SHA with the version in a trailing comment; a
+# tag is a mutable ref whoever holds the account can repoint.
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # ubuntu-latest is 26.04, where setup-python has no 3.9 build. The 24.04
+    # image has 3.9 in the setup-python manifest.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: '3.9'
+      - name: Install the font toolchain
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install --disable-pip-version-check -r requirements.lock
+      - name: Install HarfBuzz and ttfautohint
+        run: sudo apt-get update && sudo apt-get install -y libharfbuzz-bin ttfautohint
+      - name: Build and test
+        run: make test

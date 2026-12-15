@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="badge_square" format="2">
+	<unicode hex="E102"/>
+	<advance width="1200"/>
+	<outline>
+		<contour>
+			<point x="348" y="-22" type="curve"/>
+			<point x="852" y="-22" type="line"/>
+			<point x="878.51" y="-22"/>
+			<point x="900" y="-0.51"/>
+			<point x="900" y="26" type="curve"/>
+			<point x="900" y="530" type="line"/>
+			<point x="900" y="556.51"/>
+			<point x="878.51" y="578"/>
+			<point x="852" y="578" type="curve"/>
+			<point x="348" y="578" type="line"/>
+			<point x="321.49" y="578"/>
+			<point x="300" y="556.51"/>
+			<point x="300" y="530" type="curve"/>
+			<point x="300" y="26" type="line"/>
+			<point x="300" y="-0.51"/>
+			<point x="321.49" y="-22"/>
+		</contour>
+	</outline>
+</glyph>
